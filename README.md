@@ -8,7 +8,6 @@
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
 ![Version](https://img.shields.io/badge/Version-1.0-success?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 ![Made With Love](https://img.shields.io/badge/Made%20With-❤️-red?style=for-the-badge)
 
 ---
@@ -52,7 +51,7 @@ Rock-Paper-Scissors/
 │
 ├── game.py
 ├── README.md
-└── LICENSE
+└── .gitignore
 ```
 
 ---
