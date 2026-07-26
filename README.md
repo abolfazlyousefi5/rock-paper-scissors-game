@@ -61,7 +61,7 @@ Rock-Paper-Scissors/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/your-username/rock-paper-scissors.git
+git clone https://github.com/abolfazlyousefi5/rock-paper-scissors-game
 ```
 
 ### Enter the project
