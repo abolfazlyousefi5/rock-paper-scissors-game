@@ -1,55 +1,67 @@
 # 🎮 Rock Paper Scissors Game / بازی سنگ کاغذ قیچی
 
-A simple and beginner-friendly Rock Paper Scissors game built with Python. Play against the computer in your terminal!
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python" alt="Python">
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License">
+  <img src="https://img.shields.io/badge/Status-Complete-success?style=for-the-badge" alt="Status">
+</div>
 
-یک بازی ساده و مناسب مبتدیان سنگ کاغذ قیچی که با پایتون نوشته شده است. در محیط ترمینال با کامپیوتر بازی کنید!
+<br>
+
+A simple, beginner-friendly terminal game where you play against the computer. Built with pure Python to practice loops, conditionals, and the random module.
+
+یک بازی ترمینالی ساده و مناسب مبتدیان که در آن با کامپیوتر رقابت می‌کنید. این پروژه با پایتون خالص برای تمرین حلقه‌ها، شرط‌ها و ماژول random نوشته شده است.
 
 ---
 
 ## ✨ Features / ویژگی‌ها
 
-- 🔄 Play unlimited rounds until you choose to exit
-- 🤖 Computer makes random choices using `random` module
-- ✅ Input validation for invalid entries
-- 🌍 Bilingual messages (English & Persian)
-- 💻 Beginner-friendly and clean code structure
-
-- 🔄 بازی نامحدود تا زمانی که کاربر خارج شود
-- 🤖 انتخاب تصادفی کامپیوتر با ماژول `random`
-- ✅ بررسی اعتبار ورودی کاربر
-- 🌍 پیام‌های دوزبانه (انگلیسی و فارسی)
-- 💻 ساختار کد ساده و خوانا برای مبتدیان
+- 🔄 **Unlimited Rounds** / بازی نامحدود تا زمان خروج
+- 🤖 **Smart Random AI** / انتخاب تصادفی کامپیوتر
+- ✅ **Input Validation** / بررسی اعتبار ورودی و جلوگیری از کرش
+- 🌍 **Bilingual UI** / رابط کاربری دوزبانه (انگلیسی و فارسی)
+- 🧹 **Clean Code** / کدنویسی تمیز و خوانا برای یادگیری
 
 ---
 
 ## 🚀 How to Run / نحوه اجرا
 
 ### Prerequisites / پیش‌نیازها
-- Python 3.x installed on your system
-- No external libraries needed (only uses built-in `random`)
+- Python 3.x
+- No external libraries required / بدون نیاز به کتابخانه اضافی
 
-### Steps / مراحل اجرا
+### Installation & Run / نصب و اجرا
 ```bash
-# Clone the repository / کلون کردن مخزن
+# Clone the repo / کلون کردن مخزن
 git clone https://github.com/YOUR_USERNAME/rock-paper-scissors-game.git
 
-# Navigate to project folder / ورود به پوشه پروژه
+# Enter directory / ورود به پوشه
 cd rock-paper-scissors-game
 
 # Run the game / اجرای بازی
-python game.py
+python main.py
 
-🎯 Game Rules / قوانین بازی
-Choice
-Beats
-Loses To
-🪨 Rock
-✂️ Scissors
-📄 Paper
-📄 Paper
-🪨 Rock
-✂️ Scissors
-✂️ Scissors
-📄 Paper
-🪨 Rock
-Type exit at any time to quit the game.
+
+📝 Sample Output / نمونه خروجی
+Choose (rock / paper / scissors / exit): rock
+Your: rock
+Computer: scissors
+You Win! 🎉
+
+Choose (rock / paper / scissors / exit): paper
+Your: paper
+Computer: paper
+Equal!
+
+Choose (rock / paper / scissors / exit): exit
+The game is over. Bye. 👋
+
+👤 Author / نویسنده
+Abolfazl Yousefi
+🎓 Student & Python Learner
+💻 Passionate about clean and simple code
+
+<div align="center">
+⭐ If you found this helpful, please star the repo!
+⭐ اگر این پروژه برایتان مفید بود، لطفاً ستاره بدهید!
+</div>
